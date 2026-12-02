@@ -7,7 +7,7 @@ I build scalable, end-to-end web applications with a focus on clean architecture
 - 🚀 **Flagship Project:** [ClientFlow](https://client-flow-blush-xi.vercel.app) — A multi-tenant client management and service booking SaaS built with Next.js, TypeScript, Prisma, and PostgreSQL.
 - 🎓 **Education:** B.Sc. Eng. (Hons) in Computer Engineering, Faculty of Engineering, University of Ruhuna.
 - 💬 **Ask me about:** Full-stack TypeScript, Next.js App Router, REST APIs, database modeling, and automated end-to-end QA testing.
-- 📫 **Reach me:** [LinkedIn](https://linkedin.com/in/sathurjan-santhirakumar) · [Email](mailto:sathurjanthepath.com)
+- 📫 **Reach me:** [LinkedIn](https://linkedin.com/in/sathurjan-santhirakumar) · [Email](mailto:sathurjanthepath@gmail.com)
 
 ---
 
